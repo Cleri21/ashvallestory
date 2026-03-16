@@ -2,3 +2,4 @@
 export type StoryEnding = 'escape' | 'trapped' | 'awakening';
 export interface SceneChoice { id: string; label: string; nextSceneId: string; sanityDelta: number; }
 export function clampSanity(value: number): number { return Math.max(0, Math.min(100, value)); }
+export const AMBIENT_CUES = ['wind_howl', 'floorboard_creak', 'distant_whisper', 'heartbeat_pulse'] as const;
