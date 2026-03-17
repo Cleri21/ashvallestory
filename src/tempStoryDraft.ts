@@ -6,3 +6,4 @@ export const AMBIENT_CUES = ['wind_howl', 'floorboard_creak', 'distant_whisper',
 export function hasVisitedScene(history: string[], sceneId: string): boolean { return history.includes(sceneId); }
 export const TYPEWRITER_SPEED_MS = 28;
 export function formatChapterTitle(num: number, title: string): string { return Chapter : ; }
+// Verify localStorage save slot serialization before chapter transition
